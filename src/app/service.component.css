@@ -1,0 +1,33 @@
+.form-wrapper {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  font-family: Arial, sans-serif;
+}
+
+.form-wrapper label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.form-wrapper input,
+.form-wrapper textarea {
+  display: block;
+  width: 100%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+/* שדה שנגעו בו והוא לא תקין - מסגרת אדומה */
+.form-wrapper input.ng-invalid.ng-touched,
+.form-wrapper textarea.ng-invalid.ng-touched {
+  border: 2px solid #d32f2f;
+  outline: none;
+}
+
+.message {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: #fff3e0;
+  border-inline-start: 4px solid #ef6c00;
+}

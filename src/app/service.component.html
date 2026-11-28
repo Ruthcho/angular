@@ -1,0 +1,36 @@
+<div [dir]="isRtl() ? 'rtl' : 'ltr'" class="form-wrapper">
+  <h1>{{ isRtl() ? 'בקשה להנחה בארנונה' : 'Arnona Discount Request' }}</h1>
+
+  <form [formGroup]="myForm" (ngSubmit)="onSubmit()">
+
+    <label>{{ isRtl() ? 'שם' : 'Name' }}
+      <input formControlName="name" />
+    </label>
+
+    <label>{{ isRtl() ? 'טלפון' : 'Phone' }}
+      <input formControlName="phone" type="tel" />
+    </label>
+
+    <label>{{ isRtl() ? 'כתובת' : 'Address' }}
+      <input formControlName="address" />
+    </label>
+
+    <label>{{ isRtl() ? 'מספר ילדים' : 'Number of children' }}
+      <input formControlName="numOfChildren" type="number" />
+    </label>
+
+    <label>{{ isRtl() ? 'הכנסה ממוצעת לנפש' : 'Average income per person' }}
+      <input formControlName="sumPerChild" type="number" />
+    </label>
+
+    <label>{{ isRtl() ? 'הערות' : 'Notes' }}
+      <textarea formControlName="comment"></textarea>
+    </label>
+
+    <button type="submit">{{ isRtl() ? 'שלח' : 'Send' }}</button>
+  </form>
+
+  @if (message) {
+    <p class="message">{{ message }}</p>
+  }
+</div>
